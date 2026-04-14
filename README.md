@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Achievers Institute — Official Website
 
-## Getting Started
+> **"Where Discipline Meets Excellence"**
+>
+> An elite coaching institute for IIT-JEE, NEET, CUET & Classes 9–12.
+> Founded by an IIT Engineer and an Indian Army Officer.
 
-First, run the development server:
+---
+
+## Quick Start
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+| Technology | Purpose |
+|---|---|
+| Next.js 14 (App Router) | Framework |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| Framer Motion | Animations |
+| shadcn/ui | UI components |
+| React Hook Form + Zod | Form validation |
+| canvas-confetti | Success animation |
+| Lucide React | Icons |
+| Google Fonts (Poppins + Playfair Display) | Typography |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Route | Description |
+|---|---|
+| `/` | Home — Hero, Stats, Why Achievers, Courses, Super 30, Founders, Testimonials |
+| `/courses` | Detailed course cards for JEE, NEET, CUET, Foundation 9–12 |
+| `/our-story` | Founding vision, founders' bios, timeline, values |
+| `/contact` | Contact form, address, phone, email |
+| `/careers` | Open positions, expandable job cards, apply flow |
+| `/register` | ⭐ Scholarship Test registration form with confetti success modal |
+| `/api/register` | POST endpoint — stores registrations in memory, returns ID |
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Key Components
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+components/
+├── Navbar.tsx           # Sticky navbar — transparent → solid navy on scroll
+├── Footer.tsx           # 4-column footer with social links
+├── SectionHeading.tsx   # Animated heading with gold underline
+├── CTABanner.tsx        # Reusable CTA banner with date badge
+├── CourseCard.tsx       # Hover-lift course cards
+├── FeatureCard.tsx      # Glass-effect feature cards (for dark sections)
+├── FounderCard.tsx      # Founder profile cards with image
+├── TestimonialCard.tsx  # Star rating testimonial cards
+├── StatsStrip.tsx       # Animated number counters
+├── SuperThirtyGrid.tsx  # 30-avatar grid visualization
+├── RegistrationForm.tsx # Full form with React Hook Form + Zod validation
+└── SuccessModal.tsx     # Confetti success modal with Registration ID
+```
+
+---
+
+## Registration API
+
+The `/api/register` route stores submissions in an in-memory array (demo).
+
+**To go live**, replace with one of:
+- **Google Sheets** via [sheets.googleapis.com](https://developers.google.com/sheets)
+- **Firebase Firestore** — `npm install firebase`
+- **Supabase** — `npm install @supabase/supabase-js`
+- **Resend** (email confirmation) — `npm install resend`
+
+---
+
+## Design System
+
+```
+Colors:
+  Navy:  #0A1F44 (primary)
+  Gold:  #F5B700 (accent)
+  White: #ffffff
+  Gray:  #f8fafc (bg), #6b7280 (text)
+
+Fonts:
+  Headings: Playfair Display (serif)
+  Body:     Poppins (sans-serif)
+
+Radius: rounded-2xl (1rem), rounded-3xl (1.5rem)
+```
+
+---
+
+## Production Build
+
+```bash
+npm run build
+npm run start
+```
+
+---
+
+## Deploy to Vercel (Free)
+
+1. Push to GitHub
+2. Go to [vercel.com](https://vercel.com) → New Project → Import repo
+3. Click Deploy
+
+Your site will be live at `https://achievers-site.vercel.app` (or custom domain).
+
+---
+
+## License
+
+© 2026 Achievers Institute. All rights reserved.
