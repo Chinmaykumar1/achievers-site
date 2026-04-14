@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
+  basePath: "/achievers-site",
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
